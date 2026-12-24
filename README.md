@@ -1,27 +1,27 @@
+<p align="center"><img src="athar-approved-mark.png" width="160" alt="أثر — ATHAR AI Arabic fingerprint logo"></p>
+
 # ATHAR AI | أثر
 
-A local-first personal AI assistant for Windows, built for privacy and everyday productivity.
+A local-first AI workspace for Windows. I started ATHAR to work with local models, keep control over conversation history, and make Arabic feel at home in the interface.
 
-## Downloads
+## What it does
 
-The public distribution channel is being prepared. Windows installers will be published on the [Releases page](https://github.com/mohealdeen/ATHAR-AI/releases) after packaging and verification.
+- Connects to local models through Ollama.
+- Offers Arabic and English interfaces, light and dark themes, and conversation history.
+- Includes a memory centre where preferences can be reviewed and approved, and a Developer Studio for planning, previewing and checking small drafts.
 
-- Windows Setup installer
-- Portable Windows package
-- SHA-256 checksums and installation instructions
+The interface uses React and TypeScript, with a Python/FastAPI backend. Model output and performance depend on the selected model and device.
 
-This repository is for official downloads, release notes, and support. Application source code is maintained privately.
+## Release status
 
-## Features
+Version 0.16 is a development build. Windows setup and portable packages have been prepared for testing; they are not yet approved for public distribution. The public [Releases page](https://github.com/mohealdeen/ATHAR-AI/releases) is reserved for verified packages, checksums and installation notes.
 
-- Local AI with Ollama and private conversation storage
-- Arabic and English interface, with light and dark themes
-- Document assistance, memory, and a development studio
+This is the public product and support repository. The application source is private.
 
-## الدعم | Support
+## Support
 
-[Report an issue](https://github.com/mohealdeen/ATHAR-AI/issues) or ask a question. Please do not include passwords, API keys, or private documents.
+[Open an issue](https://github.com/mohealdeen/ATHAR-AI/issues) for feedback or questions. Please do not include credentials or private documents.
 
-أثر: مساعد ذكاء اصطناعي محلي، مع واجهة عربية وإنكليزية. ستتوفر النسخ الرسمية على صفحة الإصدارات بعد التحقق من حزم التثبيت.
+أثر مساحة عمل محلية للذكاء الاصطناعي، بواجهة عربية وإنكليزية وتحكّم في المحادثات والذاكرة. النسخة الحالية قيد الاختبار، وستتوفر الحزم العامة بعد مراجعتها.
 
 Developed by Mohe Aldeen Abo Harb.
