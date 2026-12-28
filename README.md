@@ -12,6 +12,12 @@ A local-first AI workspace for Windows. I started ATHAR to work with local model
 
 The interface uses React and TypeScript, with a Python/FastAPI backend. Model output and performance depend on the selected model and device.
 
+## Latest interface preview — 28 December 2026
+
+The chat-first interface is under development review. These are actual browser captures without an active local model connection; they show the interface, not inference performance or a new release.
+
+<p align="center"><img src="ATHAR-UI-20261228-Model.png" width="720" alt="ATHAR desktop chat composer and response effort selector"><br><img src="ATHAR-UI-20261228-Mobile.png" width="260" alt="ATHAR mobile browser sidebar"></p>
+
 ## Release status
 
 Version 0.16 is a development build. Windows setup and portable packages have been prepared for testing; they are not yet approved for public distribution. The public [Releases page](https://github.com/mohealdeen/ATHAR-AI/releases) is reserved for verified packages, checksums and installation notes.
